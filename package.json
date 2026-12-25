@@ -2,7 +2,7 @@
   "name": "mhabibier-profile",
   "version": "1.0.0",
   "private": true,
-  "description": "Habibie's hexadecimal portrait and cybersecurity GitHub profile",
+  "description": "Habibie's native ASCII portrait and cybersecurity GitHub profile",
   "scripts": {
     "build": "node scripts/build-ascii.cjs"
   },

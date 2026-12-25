@@ -13,12 +13,12 @@ const glyphKeyframes = Array.from({ length: frameCount }, (_, i) =>
   `@keyframes glyph-frame-${i}{0%{opacity:${i === 0 ? 1 : 0}}${i * 100 / frameCount}%{opacity:1}${(i + 1) * 100 / frameCount}%,100%{opacity:0}}`
 ).join('\n');
 const animationCss = `
-.hex-frame{opacity:0;animation-duration:${cycleSeconds}s;animation-timing-function:steps(1,end);animation-iteration-count:infinite}
-.hex-frame:first-child{opacity:1}
+.ascii-frame{opacity:0;animation-duration:${cycleSeconds}s;animation-timing-function:steps(1,end);animation-iteration-count:infinite}
+.ascii-frame:first-child{opacity:1}
 ${glyphKeyframes}
 @media(prefers-reduced-motion:reduce){
- .hex-frame{animation:none;opacity:0}
- .hex-frame:first-child{opacity:1}
+ .ascii-frame{animation:none;opacity:0}
+ .ascii-frame:first-child{opacity:1}
 }
 `;
 const typingCss = `
@@ -33,31 +33,28 @@ const typingCss = `
 @media(prefers-reduced-motion:reduce){.type-reveal{animation:none;width:var(--line-width)}.terminal-line{animation:none;clip-path:none}.typing-cursor{animation:none;opacity:0}}
 `;
 
-function asciiArt(lines, animate) {
-  if (!animate) return hexText(lines, 0);
-  const frames = Array.from({ length: frameCount }, (_, i) =>
-    `<g class="hex-frame" style="animation-name:glyph-frame-${i}">${hexText(lines, i)}</g>`
-  ).join('\n');
-  return `<g aria-hidden="true" class="portrait-hex">${frames}</g>`;
+function frameLines(lines, frame) {
+  if (frame === 0) return lines;
+  // Substitute only characters with similar visual weight. Spaces, positions,
+  // and the silhouette stay fixed; all profile information stays still.
+  const weights = ['@%MW', '#g', 'kj', 'i|!', ';:', '.,'];
+  return lines.map((line, y) => [...line].map((char, x) => {
+    const group = weights.find((choices) => choices.includes(char));
+    if (!group) return char;
+    const hash = ((x + 1) * 73856093 ^ (y + 1) * 19349663 ^ frame * 83492791) >>> 0;
+    if (hash % 100 >= 28) return char;
+    const alternatives = [...group].filter((candidate) => candidate !== char);
+    return alternatives[Math.floor(hash / 100) % alternatives.length];
+  }).join(''));
 }
 
-function hexText(lines, frame) {
-  // Preserve the source silhouette and tonal weights using hexadecimal only.
-  const weights = [['@%MW', 1], ['#g', .86], ['kj', .72], ['i|!', .55], [';:', .4], ['.,', .28]];
-  const digits = '0123456789ABCDEF';
-  const body = lines.map((line, y) => {
-    const runs = [];
-    [...line].forEach((char, x) => {
-      const opacity = char === ' ' ? 1 : weights.find(([group]) => group.includes(char))?.[1] ?? .55;
-      const hash = ((x + 1) * 73856093 ^ (y + 1) * 19349663 ^ frame * 83492791) >>> 0;
-      const digit = char === ' ' ? ' ' : digits[Math.floor(hash / 100) % digits.length];
-      const previous = runs[runs.length - 1];
-      if (previous?.opacity === opacity) previous.text += digit;
-      else runs.push({ opacity, text: digit });
-    });
-    return `<tspan x="15" y="${30 + y * 19}">${runs.map((run) => `<tspan opacity="${run.opacity}">${run.text}</tspan>`).join('')}</tspan>`;
-  }).join('\n');
-  return `<text xml:space="preserve">${body}</text>`;
+function asciiArt(lines, animate) {
+  const renderText = (frame) => `<text xml:space="preserve">${frame.map((line, i) => `<tspan x="15" y="${30 + i * 19}">${escape(line)}</tspan>`).join('\n')}</text>`;
+  if (!animate) return renderText(lines);
+  const asciiFrames = Array.from({ length: frameCount }, (_, i) =>
+    `<g class="ascii-frame" style="animation-name:glyph-frame-${i}">${renderText(frameLines(lines, i))}</g>`
+  ).join('\n');
+  return `<g aria-hidden="true" class="portrait-ascii">${asciiFrames}</g>`;
 }
 
 async function photoToText(input) {
@@ -126,9 +123,8 @@ function svgFor(lines, theme, animate = false) {
   const field = (y, label, value) => {
     const dots = '.'.repeat(Math.max(2, 14 - label.length));
     const html = `<text x="405" y="${y}" fill="${c.fg}"><tspan fill="${c.muted}">. </tspan><tspan fill="${c.key}">${escape(label)}</tspan>:<tspan fill="${c.muted}"> ${dots} </tspan><tspan fill="${c.value}">${escape(value)}</tspan></text>`;
-    // Keep the full email visible independently of typing clip/font metrics.
-    if (label === 'Email') return `<a href="mailto:${escape(value)}">${html}</a>`;
-    return typeLine(html, y, `. ${label}: ${dots} ${value}`);
+    const typed = typeLine(html, y, `. ${label}: ${dots} ${value}`);
+    return label === 'Email' ? `<a href="mailto:${escape(value)}">${typed}</a>` : typed;
   };
   const heading = (y, label) => text(405, y, label + ' ' + '-'.repeat(Math.max(3, 53 - label.length)));
   const terminal = [
@@ -150,8 +146,8 @@ function svgFor(lines, theme, animate = false) {
   ].join('\n');
   return `<?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="985" height="530" viewBox="0 0 985 530" role="img" aria-labelledby="title desc" xml:space="preserve">
-<title id="title">Habibie — hexadecimal terminal GitHub profile</title>
-<desc id="desc">A coarse portrait formed entirely from 39 columns and 26 rows of text characters${animate ? ', with changing glyphs and hexadecimal digits only' : ''}, beside Habibie's cybersecurity interests and contact information${animate ? ', typed line by line once on load' : ''}.</desc>
+<title id="title">Habibie — ASCII terminal GitHub profile</title>
+<desc id="desc">A coarse portrait formed entirely from 39 columns and 26 rows of text characters${animate ? ', with changing ASCII glyphs only' : ''}, beside Habibie's cybersecurity interests and contact information${animate ? ', typed line by line once on load' : ''}.</desc>
 <style>text{font-family:Consolas,'Liberation Mono','DejaVu Sans Mono',monospace;font-size:16px;white-space:pre}text,tspan{white-space:pre}${animate ? animationCss + typingCss : ''}</style>
 ${animate ? `<defs>${typingDefs.join('\n')}</defs>` : ''}
 <rect width="985" height="530" fill="${c.bg}" rx="15"/>
@@ -166,8 +162,8 @@ async function main() {
   const lines = (await fs.readFile(textPath, 'utf8')).trimEnd().split('\n');
   const portraitSvgFor = (animate) => `<?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="400" height="530" viewBox="0 0 400 530" xml:space="preserve">
-<title>Habibie — hexadecimal portrait</title>
-<desc>A coarse hexadecimal portrait${animate ? ' with changing hexadecimal glyphs only; reduced motion displays a still hexadecimal portrait' : ''}.</desc>
+<title>Habibie — ASCII portrait</title>
+<desc>A coarse ASCII portrait${animate ? ' with changing ASCII glyphs only; reduced motion displays a still ASCII portrait' : ''}.</desc>
 <style>text{font-family:Consolas,'Liberation Mono','DejaVu Sans Mono',monospace;font-size:16px;white-space:pre}${animate ? animationCss : ''}</style>
 <rect width="400" height="530" fill="#161b22" rx="15"/>
 <g fill="#c9d1d9">${asciiArt(lines, animate)}</g>
