@@ -111,7 +111,11 @@ function svgFor(lines, theme, animate = false) {
     const duration = Math.max(.06, chars * .012);
     const delay = typingOffset;
     const id = `terminal-type-${typingDefs.length}`;
-    const timing = `--line-width:${chars}ch;animation-duration:${duration.toFixed(3)}s;animation-delay:${delay.toFixed(3)}s;animation-timing-function:steps(${chars},end)`;
+    // Use explicit SVG text metrics instead of CSS ch, which varies by font.
+    const textWidth = chars * 9.6;
+    const revealWidth = textWidth + 9.6 + 4;
+    html = html.replace('<text ', `<text textLength="${textWidth}" lengthAdjust="spacingAndGlyphs" `);
+    const timing = `--line-width:${revealWidth}px;animation-duration:${duration.toFixed(3)}s;animation-delay:${delay.toFixed(3)}s;animation-timing-function:steps(${chars},end)`;
     typingDefs.push(`<clipPath id="${id}" clipPathUnits="userSpaceOnUse"><rect class="type-reveal" x="405" y="${y - 18}" width="570" height="24" style="${timing}"/></clipPath>`);
     typingOffset += duration + .07;
     // Remove the clip when typing finishes. Font metrics can differ between
@@ -172,7 +176,10 @@ async function main() {
   await sharp(Buffer.from(portraitSvgFor(false)), { density: 144 }).png().toFile(path.join(root, 'assets', 'habibie-ascii.png'));
   for (const theme of ['dark', 'light']) {
     const stem = path.join(root, 'assets', `profile-ascii-${theme}`);
-    await fs.writeFile(`${stem}.svg`, svgFor(lines, theme, true));
+    const animatedSvg = svgFor(lines, theme, true);
+    await fs.writeFile(`${stem}.svg`, animatedSvg);
+    // A new asset URL bypasses caches holding the previous hexadecimal image.
+    await fs.writeFile(path.join(root, 'assets', `profile-ascii-typed-v2-${theme}.svg`), animatedSvg);
     await sharp(Buffer.from(svgFor(lines, theme)), { density: 144 }).png().toFile(`${stem}.png`);
     console.log(`Built profile-ascii-${theme}: animated native SVG text and static PNG`);
   }

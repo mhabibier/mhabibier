@@ -27,7 +27,7 @@
     <button id="theme" type="button" aria-pressed="false">Light mode</button>
   </nav>
   <main>
-    <img class="hero" id="hero" src="assets/profile-ascii-dark.svg" width="985" height="530" alt="Habibie's animated ASCII portrait beside a cybersecurity and networking terminal profile">
+    <img class="hero" id="hero" src="assets/profile-ascii-typed-v2-dark.svg" width="985" height="530" alt="Habibie's animated ASCII portrait beside a cybersecurity and networking terminal profile">
     <div class="intro">
       <h2>Hi, I'm Habibie</h2>
       <p>A cybersecurity and networking enthusiast, learning how systems work and how to make them more secure.</p>
@@ -56,7 +56,7 @@
     button.addEventListener('click', () => {
       const light = document.documentElement.dataset.theme !== 'light';
       document.documentElement.dataset.theme = light ? 'light' : 'dark';
-      document.getElementById('hero').src = `assets/profile-ascii-${light ? 'light' : 'dark'}.svg`;
+      document.getElementById('hero').src = `assets/profile-ascii-typed-v2-${light ? 'light' : 'dark'}.svg`;
       button.textContent = light ? 'Dark mode' : 'Light mode';
       button.setAttribute('aria-pressed', String(light));
     });

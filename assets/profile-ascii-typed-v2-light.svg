@@ -1,0 +1,270 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="985" height="530" viewBox="0 0 985 530" role="img" aria-labelledby="title desc" xml:space="preserve">
+<title id="title">Habibie — ASCII terminal GitHub profile</title>
+<desc id="desc">A coarse portrait formed entirely from 39 columns and 26 rows of text characters, with changing ASCII glyphs only, beside Habibie's cybersecurity interests and contact information, typed line by line once on load.</desc>
+<style>text{font-family:Consolas,'Liberation Mono','DejaVu Sans Mono',monospace;font-size:16px;white-space:pre}text,tspan{white-space:pre}
+.ascii-frame{opacity:0;animation-duration:0.4s;animation-timing-function:steps(1,end);animation-iteration-count:infinite}
+.ascii-frame:first-child{opacity:1}
+@keyframes glyph-frame-0{0%{opacity:1}0%{opacity:1}12.5%,100%{opacity:0}}
+@keyframes glyph-frame-1{0%{opacity:0}12.5%{opacity:1}25%,100%{opacity:0}}
+@keyframes glyph-frame-2{0%{opacity:0}25%{opacity:1}37.5%,100%{opacity:0}}
+@keyframes glyph-frame-3{0%{opacity:0}37.5%{opacity:1}50%,100%{opacity:0}}
+@keyframes glyph-frame-4{0%{opacity:0}50%{opacity:1}62.5%,100%{opacity:0}}
+@keyframes glyph-frame-5{0%{opacity:0}62.5%{opacity:1}75%,100%{opacity:0}}
+@keyframes glyph-frame-6{0%{opacity:0}75%{opacity:1}87.5%,100%{opacity:0}}
+@keyframes glyph-frame-7{0%{opacity:0}87.5%{opacity:1}100%,100%{opacity:0}}
+@media(prefers-reduced-motion:reduce){
+ .ascii-frame{animation:none;opacity:0}
+ .ascii-frame:first-child{opacity:1}
+}
+
+.type-reveal,.typing-cursor{font-family:Consolas,'Liberation Mono','DejaVu Sans Mono',monospace;font-size:16px}
+.type-reveal{animation-name:terminal-type;animation-iteration-count:1;animation-fill-mode:both}
+.terminal-line{animation-name:terminal-unclip;animation-iteration-count:1;animation-fill-mode:forwards;animation-timing-function:steps(1,end)}
+.typing-cursor{opacity:0;animation-name:terminal-cursor,terminal-cursor-visible;animation-iteration-count:1;animation-fill-mode:both,forwards}
+@keyframes terminal-type{from{width:0}to{width:var(--line-width)}}
+@keyframes terminal-unclip{from{clip-path:var(--typing-clip)}to{clip-path:none}}
+@keyframes terminal-cursor{from{transform:translateX(0)}to{transform:translateX(var(--line-width))}}
+@keyframes terminal-cursor-visible{0%,99.99%{opacity:1}100%{opacity:0}}
+@media(prefers-reduced-motion:reduce){.type-reveal{animation:none;width:var(--line-width)}.terminal-line{animation:none;clip-path:none}.typing-cursor{animation:none;opacity:0}}
+</style>
+<defs><clipPath id="terminal-type-0" clipPathUnits="userSpaceOnUse"><rect class="type-reveal" x="405" y="12" width="570" height="24" style="--line-width:532px;animation-duration:0.648s;animation-delay:0.180s;animation-timing-function:steps(54,end)"/></clipPath>
+<clipPath id="terminal-type-1" clipPathUnits="userSpaceOnUse"><rect class="type-reveal" x="405" y="50" width="570" height="24" style="--line-width:445.6px;animation-duration:0.540s;animation-delay:0.898s;animation-timing-function:steps(45,end)"/></clipPath>
+<clipPath id="terminal-type-2" clipPathUnits="userSpaceOnUse"><rect class="type-reveal" x="405" y="76" width="570" height="24" style="--line-width:388px;animation-duration:0.468s;animation-delay:1.508s;animation-timing-function:steps(39,end)"/></clipPath>
+<clipPath id="terminal-type-3" clipPathUnits="userSpaceOnUse"><rect class="type-reveal" x="405" y="114" width="570" height="24" style="--line-width:32.8px;animation-duration:0.060s;animation-delay:2.046s;animation-timing-function:steps(2,end)"/></clipPath>
+<clipPath id="terminal-type-4" clipPathUnits="userSpaceOnUse"><rect class="type-reveal" x="405" y="152" width="570" height="24" style="--line-width:532px;animation-duration:0.648s;animation-delay:2.176s;animation-timing-function:steps(54,end)"/></clipPath>
+<clipPath id="terminal-type-5" clipPathUnits="userSpaceOnUse"><rect class="type-reveal" x="405" y="190" width="570" height="24" style="--line-width:445.6px;animation-duration:0.540s;animation-delay:2.894s;animation-timing-function:steps(45,end)"/></clipPath>
+<clipPath id="terminal-type-6" clipPathUnits="userSpaceOnUse"><rect class="type-reveal" x="405" y="216" width="570" height="24" style="--line-width:407.2px;animation-duration:0.492s;animation-delay:3.504s;animation-timing-function:steps(41,end)"/></clipPath>
+<clipPath id="terminal-type-7" clipPathUnits="userSpaceOnUse"><rect class="type-reveal" x="405" y="242" width="570" height="24" style="--line-width:340px;animation-duration:0.408s;animation-delay:4.066s;animation-timing-function:steps(34,end)"/></clipPath>
+<clipPath id="terminal-type-8" clipPathUnits="userSpaceOnUse"><rect class="type-reveal" x="405" y="268" width="570" height="24" style="--line-width:445.6px;animation-duration:0.540s;animation-delay:4.544s;animation-timing-function:steps(45,end)"/></clipPath>
+<clipPath id="terminal-type-9" clipPathUnits="userSpaceOnUse"><rect class="type-reveal" x="405" y="306" width="570" height="24" style="--line-width:32.8px;animation-duration:0.060s;animation-delay:5.154s;animation-timing-function:steps(2,end)"/></clipPath>
+<clipPath id="terminal-type-10" clipPathUnits="userSpaceOnUse"><rect class="type-reveal" x="405" y="344" width="570" height="24" style="--line-width:532px;animation-duration:0.648s;animation-delay:5.284s;animation-timing-function:steps(54,end)"/></clipPath>
+<clipPath id="terminal-type-11" clipPathUnits="userSpaceOnUse"><rect class="type-reveal" x="405" y="382" width="570" height="24" style="--line-width:349.6px;animation-duration:0.420s;animation-delay:6.002s;animation-timing-function:steps(35,end)"/></clipPath>
+<clipPath id="terminal-type-12" clipPathUnits="userSpaceOnUse"><rect class="type-reveal" x="405" y="408" width="570" height="24" style="--line-width:436px;animation-duration:0.528s;animation-delay:6.492s;animation-timing-function:steps(44,end)"/></clipPath>
+<clipPath id="terminal-type-13" clipPathUnits="userSpaceOnUse"><rect class="type-reveal" x="405" y="460" width="570" height="24" style="--line-width:234.39999999999998px;animation-duration:0.276s;animation-delay:7.090s;animation-timing-function:steps(23,end)"/></clipPath>
+<clipPath id="terminal-type-14" clipPathUnits="userSpaceOnUse"><rect class="type-reveal" x="405" y="488" width="570" height="24" style="--line-width:349.6px;animation-duration:0.420s;animation-delay:7.436s;animation-timing-function:steps(35,end)"/></clipPath></defs>
+<rect width="985" height="530" fill="#f6f8fa" rx="15"/>
+<g fill="#24292f"><g aria-hidden="true" class="portrait-ascii"><g class="ascii-frame" style="animation-name:glyph-frame-0"><text xml:space="preserve"><tspan x="15" y="30">              ,:,::</tspan>
+<tspan x="15" y="49">         ,;i#MMWM%M@%MWj,</tspan>
+<tspan x="15" y="68">       ;#MWMg#MMM@%@@%M%M#MM#j,</tspan>
+<tspan x="15" y="87">     !WMM%%M%M#M%M@%@@%@@%@@%M%g;</tspan>
+<tspan x="15" y="106">   !%%M@%@%M#MMW%%M%%@@%@@%@@%@@%|</tspan>
+<tspan x="15" y="125">  j%@%%@@%@%%M%M#Wgk#gk#g#W%@@%@%%;</tspan>
+<tspan x="15" y="144">  !%%M%%#ji:;,::.,:.,;,:!i!|gW@%M%g</tspan>
+<tspan x="15" y="163">   #MM||i;!,::.,:.,:.:;i;!i!|i#%%Mj</tspan>
+<tspan x="15" y="182">   jWki;!i:;,,:.,:.,:.:;i;|j!jik%%,</tspan>
+<tspan x="15" y="201">   !M!!i!ji|kj|!,,:,;|jkkjikj|jjMj</tspan>
+<tspan x="15" y="220">   ,Wi;!i;!i;!j||i:|i||j!|j|ji|kj,</tspan>
+<tspan x="15" y="239">  .i;ji;!i|#g!|i;;,!|i!|gikj!|iiki!</tspan>
+<tspan x="15" y="258">  ,;,!!,:;,:;,,;,:;i!!,:;i;!i;|j||.</tspan>
+<tspan x="15" y="277">   ,:i;;,,:.,:.:!,:!j!;.:;,:!j!kj:</tspan>
+<tspan x="15" y="296">    ,!i:;,,:.,:i!;,;ji::.:;i;|iij</tspan>
+<tspan x="15" y="315">     ,!i:;,,:.:!j!ji||,,:,;!j|k,,</tspan>
+<tspan x="15" y="334">      ,!i:;,:;i!|j!|i||,:!i!ji:</tspan>
+<tspan x="15" y="353">       ,!i;;i;|j!!i;|i||i!|i|:</tspan>
+<tspan x="15" y="372">         ;j;!i;!i!|j!|j!|i|kj</tspan>
+<tspan x="15" y="391">          |i!!i;!i!!j!|ii#g#k</tspan>
+<tspan x="15" y="410">          ;|i|kji#g#Wg#Mgkkji|</tspan>
+<tspan x="15" y="429">           ;!i!jiikjk#gijj|jj;.</tspan>
+<tspan x="15" y="448">            ,;,:!i;!i!|i;|j!: ,:</tspan>
+<tspan x="15" y="467">       ,      .,:;,:;,:!i;; ,. ,: ,</tspan>
+<tspan x="15" y="486">                 ,:.,;,:: ,. ,.</tspan>
+<tspan x="15" y="505">                  ,:.,. ,</tspan></text></g>
+<g class="ascii-frame" style="animation-name:glyph-frame-1"><text xml:space="preserve"><tspan x="15" y="30">              ,:.::</tspan>
+<tspan x="15" y="49">         ,:i#MMWMW@@@M%j,</tspan>
+<tspan x="15" y="68">       ;#MWMggMMM@%M@%M%MgMM#j,</tspan>
+<tspan x="15" y="87">     !WW%M%M%M#M%M@%@@%@@%W@WM%g;</tspan>
+<tspan x="15" y="106">   !%@M@M@@M#MMW%%M%%@@%%@%@@MMMW|</tspan>
+<tspan x="15" y="125">  j%@%@W@%@%%W@W#Wgj##k#g#W%%@%M%%;</tspan>
+<tspan x="15" y="144">  !%%M%%gki;:.;:.,:.,;,:!!!!gW@%%Mg</tspan>
+<tspan x="15" y="163">   g%@||i;!.::.,:,,:.;;i:!i!|i#M%Mj</tspan>
+<tspan x="15" y="182">   jWji;!i:;.,:.,:.,:.;:|;|j!jik%@,</tspan>
+<tspan x="15" y="201">   !M!ii!k|!kj|!,,:,;|kkkjikk|jjMj</tspan>
+<tspan x="15" y="220">   ,Wi;!i:!|:!k!!|;|ii|k!|j|ji!kk,</tspan>
+<tspan x="15" y="239">  .i:j|;ii!#g!i!:;,!|i!|gikj!|!!ji!</tspan>
+<tspan x="15" y="258">  ,;,!i,:;,:;,,;,;:ii!,:;i;!i;|k||.</tspan>
+<tspan x="15" y="277">   ,;i;:.,;,.;.:i,:!k!:.;;,:|k!kj:</tspan>
+<tspan x="15" y="296">    ,ii::..:,,;i!;,;ki;:.:;i:|iij</tspan>
+<tspan x="15" y="315">     ,||;;,,:.:!j!ki||,.;.:!k|k,.</tspan>
+<tspan x="15" y="334">      ,!i:;,;;|!|j!|i|i.;!i!ji;</tspan>
+<tspan x="15" y="353">       ,!i;:i:|ki!i;!i||i!|i|;</tspan>
+<tspan x="15" y="372">         ;k;!i;!i|!j|!j!|||kj</tspan>
+<tspan x="15" y="391">          |iii|:!i|!k!|i!#ggk</tspan>
+<tspan x="15" y="410">          ;ii|kji#g#Wg#Wgjjji|</tspan>
+<tspan x="15" y="429">           ;i!!j!ikjk##ikj|jj;,</tspan>
+<tspan x="15" y="448">            ,;,;!!:ii!|i;!j|: ,:</tspan>
+<tspan x="15" y="467">       ,      ,,:;,:;.:!i;; .. ,: ,</tspan>
+<tspan x="15" y="486">                 ,:.,;,:; ,. ,.</tspan>
+<tspan x="15" y="505">                  .:.,. ,</tspan></text></g>
+<g class="ascii-frame" style="animation-name:glyph-frame-2"><text xml:space="preserve"><tspan x="15" y="30">              ,;,:;</tspan>
+<tspan x="15" y="49">         .;igWM@%%M@%MWj,</tspan>
+<tspan x="15" y="68">       ;#MWM##MMM@M@@%M%Mg%@#j,</tspan>
+<tspan x="15" y="87">     !WWM%%M%M#M%WW%@@%@@%@%%M%g;</tspan>
+<tspan x="15" y="106">   !%%M@%%%M#MMWM%@%MW@%@@M@@@@@%|</tspan>
+<tspan x="15" y="125">  k%%%@@@%@%W%%M#Wgjggk###W%W@%@%%;</tspan>
+<tspan x="15" y="144">  !@%M%%gji:;.::.,;,.;,:!i!|gW@%W%g</tspan>
+<tspan x="15" y="163">   g%@|i!;|,::..:,.;.::i;|i!|!#%%Mj</tspan>
+<tspan x="15" y="182">   jWki:|!::..:.,;.,:,::i:|k!kikM%,</tspan>
+<tspan x="15" y="201">   iM!!!!ji|kj||,,;,;ijjkjijk|jkMj</tspan>
+<tspan x="15" y="220">   ,@i;|!;!i;!j||!;|!!!j!|j|ji|kj,</tspan>
+<tspan x="15" y="239">  ,!;ki;!ii#g!|i;;,!|i!|gikj|ii|k!!</tspan>
+<tspan x="15" y="258">  ,;,!|,:;.:;,,;,::i!!,::i;!i;|k!|.</tspan>
+<tspan x="15" y="277">   ,:i;:,,:.,;.:!.;ij!;.;:,;!k|jj:</tspan>
+<tspan x="15" y="296">    ,!i:;,.:,.:i!;.;ji::.;:i;ii!j</tspan>
+<tspan x="15" y="315">     .!i;:.,:.:!k!ki||,,:,;!k!k,,</tspan>
+<tspan x="15" y="334">      .!!;;,:;i||k!|i||,:ii|ji;</tspan>
+<tspan x="15" y="353">       ,!i;:i;|j!!i;|ii|i!|!|:</tspan>
+<tspan x="15" y="372">         ;j:||:!i!ij!|j!|i|jj</tspan>
+<tspan x="15" y="391">          |i!!i;|i!!j!!ii#ggk</tspan>
+<tspan x="15" y="410">          ;iiikki#g#Wgg%gjkji|</tspan>
+<tspan x="15" y="429">           ;!i!jiikjkg#ikj|kj:.</tspan>
+<tspan x="15" y="448">            ,;,:ii:!i|!i;!j!; ,:</tspan>
+<tspan x="15" y="467">       ,      ..:;.:;.:!i;: ,, .: .</tspan>
+<tspan x="15" y="486">                 ,:.,;,;: ,, ,.</tspan>
+<tspan x="15" y="505">                  ,:.,. ,</tspan></text></g>
+<g class="ascii-frame" style="animation-name:glyph-frame-3"><text xml:space="preserve"><tspan x="15" y="30">              ,;.:;</tspan>
+<tspan x="15" y="49">         ,;i#MMWM%M@%%Wj,</tspan>
+<tspan x="15" y="68">       ;#W%WggW@MM%@@%M%M#MM#j,</tspan>
+<tspan x="15" y="87">     !W@M%%M%M#M%%@%@%M@@%MW%M%g;</tspan>
+<tspan x="15" y="106">   i@%M%M@%W#W%W%%M%%@@%@@%@@%W@%!</tspan>
+<tspan x="15" y="125">  j%@%%MW%@%@M%M#Wgk#gj#g#@%@@%@M%;</tspan>
+<tspan x="15" y="144">  !%%M%Wgji:;,::.,:,.;.:!i!i#%@%M@g</tspan>
+<tspan x="15" y="163">   g%M||i;!,::,.;.,;.:;i;!i!!|#%%@k</tspan>
+<tspan x="15" y="182">   j@k!;!i;;,,;,.;.,:.:;i:|k!jik%%.</tspan>
+<tspan x="15" y="201">   !M|!i!ji|jj|!.,:,:|jkkkijj|kjMj</tspan>
+<tspan x="15" y="220">   ,Wi;!i;!i;|j||!;!!i|j!|j|ji|kj,</tspan>
+<tspan x="15" y="239">  .!;k!:|||g#!|i;;,||i!|gikji|iiki|</tspan>
+<tspan x="15" y="258">  ,;,!!,;:,::.,;,:;i!!,::|:!!:|ji|.</tspan>
+<tspan x="15" y="277">   ,:|;:,,:,.;.:|,:ij|:,::.:|j!kk:</tspan>
+<tspan x="15" y="296">    ,ii;;.,:.,:i|;,;ji::.:;|;|i|k</tspan>
+<tspan x="15" y="315">     ,!i::,.;,:|jiji||,,:,;!jij,,</tspan>
+<tspan x="15" y="334">      ,!|;;,;;ii|k!ii||,:!|!ji:</tspan>
+<tspan x="15" y="353">       ,!|;;i;!j!!!;|i||iiii|;</tspan>
+<tspan x="15" y="372">         ;j;ii;ii!|j!|j!|iijj</tspan>
+<tspan x="15" y="391">          |i!!i;!i!ij!!ii#g#k</tspan>
+<tspan x="15" y="410">          ;||!jji#g#WggMgkkjii</tspan>
+<tspan x="15" y="429">           ;!i!ki|kjk##|jk|jj;.</tspan>
+<tspan x="15" y="448">            ,;,:!!;!|!!i;iji: ,:</tspan>
+<tspan x="15" y="467">       .      ..:;,:;,:!i:; .. ,: ,</tspan>
+<tspan x="15" y="486">                 ,;,,:.;: ,. .,</tspan>
+<tspan x="15" y="505">                  ,;.,, ,</tspan></text></g>
+<g class="ascii-frame" style="animation-name:glyph-frame-4"><text xml:space="preserve"><tspan x="15" y="30">              .:.::</tspan>
+<tspan x="15" y="49">         ,;igMM@M%M@%M%k,</tspan>
+<tspan x="15" y="68">       ;#MWWg#M@@M%@@%M%W#MM#j,</tspan>
+<tspan x="15" y="87">     !WMM%%%%M#@MM@WM@@@@%@M%%%g;</tspan>
+<tspan x="15" y="106">   !%%@@%W%Mg@M%%@W%%@@@@@%@@%@@%|</tspan>
+<tspan x="15" y="125">  j%@%%M@WWW%M@WgW#kggk#ggW%@@%@M%;</tspan>
+<tspan x="15" y="144">  !W%MM@#ji;;,::,,;.,;,:!i!|#W%WM%g</tspan>
+<tspan x="15" y="163">   #MM!|i:i.;:..:..:.:;i;!!!|i#%%Mj</tspan>
+<tspan x="15" y="182">   jMji;!i:;,,:.,:.,:,:;|:ij!jik%%,</tspan>
+<tspan x="15" y="201">   !M|!!!ji!kj|!,,:.;|jkjjikj|kk%k</tspan>
+<tspan x="15" y="220">   ,Wi:!i;!!;|j||i;|ii|j!|j|j!|kj,</tspan>
+<tspan x="15" y="239">  .i:ji;!||##!!i;;.||i!|gikk!|iikii</tspan>
+<tspan x="15" y="258">  ,:.!!.::,:;.,;.:;!!!,;;i;|!;|k|i.</tspan>
+<tspan x="15" y="277">   ,:i;;,,:.,:,:i,:!j!;.:;,;!j!kj;</tspan>
+<tspan x="15" y="296">    ,ii:;,.:.,:|!;.;k!;;.::i;iiij</tspan>
+<tspan x="15" y="315">     ,!|::,.:.:!j!ki|i,,:,:!j!k.,</tspan>
+<tspan x="15" y="334">      ,!i:;,:;i!|j!|!i!.:ii|j|:</tspan>
+<tspan x="15" y="353">       ,!i;:!;|k|!i;ii||ii|||:</tspan>
+<tspan x="15" y="372">         ;j;!i:!i!ij!|j!|!ijj</tspan>
+<tspan x="15" y="391">          |i!|i:!i!!k!|iigggk</tspan>
+<tspan x="15" y="410">          ;!!!kjig##Wg#Mgkkj||</tspan>
+<tspan x="15" y="429">           ;ii!jiijkk#gijjijk;.</tspan>
+<tspan x="15" y="448">            .;,:|i;|!!|i;|j!: .:</tspan>
+<tspan x="15" y="467">       ,      ,,;;,;;.;!i;; .. ,: .</tspan>
+<tspan x="15" y="486">                 ,:.,;,:: ,, ..</tspan>
+<tspan x="15" y="505">                  ,;... ,</tspan></text></g>
+<g class="ascii-frame" style="animation-name:glyph-frame-5"><text xml:space="preserve"><tspan x="15" y="30">              ,:,;:</tspan>
+<tspan x="15" y="49">         ,;i#@%WM%MM%MWj,</tspan>
+<tspan x="15" y="68">       :#@WW##M%M@%@@%M@W#%Mgj,</tspan>
+<tspan x="15" y="87">     !%MM%%M%MgM%M@W@@%M@M@@%M%g;</tspan>
+<tspan x="15" y="106">   !%MM@MM%M#MWW%WW%M%@%W@%@@@@W%|</tspan>
+<tspan x="15" y="125">  j%@%M@@%@W%M%M#W#jggk#g#@%@@W@%W;</tspan>
+<tspan x="15" y="144">  !M%%%M#ji:;,;:,.:..:,:|i!|gW%%M%g</tspan>
+<tspan x="15" y="163">   #MM||i;i,;:,,:.,:,:;i;ii!|i#W%Mk</tspan>
+<tspan x="15" y="182">   j%ji:!i:;,,:.,:.,:.:;i;|j!kikM%,</tspan>
+<tspan x="15" y="201">   iM!!i!k!|kj||,,;,;|jkjj!jj|jjMj</tspan>
+<tspan x="15" y="220">   ,W!;!!;!i;!j||i:|i||j!ij|ji|kj,</tspan>
+<tspan x="15" y="239">  ,i;ki:!!|#gi||:;,i||!ig|jj||iiki|</tspan>
+<tspan x="15" y="258">  .;,!!.::,:;,,:.::ii!.;:i:!i;!j|!.</tspan>
+<tspan x="15" y="277">   ,:i;:,.:,,:.;!,;!k!;.::,;!j!kk:</tspan>
+<tspan x="15" y="296">    ,!|;;,,;..:i!;,;ji::,:;i;||ij</tspan>
+<tspan x="15" y="315">     .|i:;,.:.;!j!ji||.,:,;!j|j,,</tspan>
+<tspan x="15" y="334">      ,!i;;.::|!|k!!i||.:ii!ji;</tspan>
+<tspan x="15" y="353">       ,!i;:i;!ki|i:|i|!|!|i!:</tspan>
+<tspan x="15" y="372">         ;j;!i:ii!|ji!j!|!|kk</tspan>
+<tspan x="15" y="391">          !i!!i;!i!!j!|i|##gk</tspan>
+<tspan x="15" y="410">          :|i|kki#g#Wg#Mgkkj!!</tspan>
+<tspan x="15" y="429">           ;!iikiijjj##ikj|kj:,</tspan>
+<tspan x="15" y="448">            .;.:!i;!i!!i:|j!: ,;</tspan>
+<tspan x="15" y="467">       ,      ,,:;,;;,;|i;; ,. .: ,</tspan>
+<tspan x="15" y="486">                 ,:,.;,:: ,. ,.</tspan>
+<tspan x="15" y="505">                  ,:.., ,</tspan></text></g>
+<g class="ascii-frame" style="animation-name:glyph-frame-6"><text xml:space="preserve"><tspan x="15" y="30">              ,:,:;</tspan>
+<tspan x="15" y="49">         ,;igW%W@MM@%%%j,</tspan>
+<tspan x="15" y="68">       :#M%MggMMM@%M@MM%M#MM#k,</tspan>
+<tspan x="15" y="87">     !WMM%W%WMgMWM@%@@%%@@@@MM%g:</tspan>
+<tspan x="15" y="106">   !W%MMW@M%gMWW%%@%%@@%@@%@@%W@%|</tspan>
+<tspan x="15" y="125">  j%@%%@M%WW%M%M#W#jg#k#g#WM@M%@%%;</tspan>
+<tspan x="15" y="144">  !%%MW%gji;:,:;.,:,.;,;!|!|gWM%MMg</tspan>
+<tspan x="15" y="163">   #MM|ii;!.::..:,.:.::i;!!!|i#%%Wj</tspan>
+<tspan x="15" y="182">   j@j|;!i:;,.:,,:..:.:;i;ij|jik%%,</tspan>
+<tspan x="15" y="201">   !Mi!||ji|jj|!,,:,;|kjkjijkijjMj</tspan>
+<tspan x="15" y="220">   ,@i;!!;!i;!k||i;|i||j!|j|ji|jj,</tspan>
+<tspan x="15" y="239">  .i;ji;i!|#g!||::.!|i!|#|kj!|iiki!</tspan>
+<tspan x="15" y="258">  ,;,!!.::.:;.,;,:;!!|.::i;!!;!j||,</tspan>
+<tspan x="15" y="277">   ,:i;;..:,,:.;!.:|k!;.:;,:!j!kj:</tspan>
+<tspan x="15" y="296">    ,!i:;,,:.,:i!;,;j!;:.:;|;||ij</tspan>
+<tspan x="15" y="315">     .!|:;.,:.:!j!ji!|,,;.;!j|k,,</tspan>
+<tspan x="15" y="334">      ,!i::.;;|!|j!|!|!.:!i!ji;</tspan>
+<tspan x="15" y="353">       .!|;;i:|j|!i;|||!i!|i!:</tspan>
+<tspan x="15" y="372">         ;j:!|:!i||j!!j||iikj</tspan>
+<tspan x="15" y="391">          i|!!i;!ii!j!|iig##k</tspan>
+<tspan x="15" y="410">          :|i|jji###Wg#M#kjki|</tspan>
+<tspan x="15" y="429">           ;iiijiikjk#gikj|kj;,</tspan>
+<tspan x="15" y="448">            .:.;!|;!!!|i;|j!: .:</tspan>
+<tspan x="15" y="467">       ,      ,.:;.;;,;!i;; ,. ,: .</tspan>
+<tspan x="15" y="486">                 ,;.,;,;: ,. .,</tspan>
+<tspan x="15" y="505">                  ,;.,. .</tspan></text></g>
+<g class="ascii-frame" style="animation-name:glyph-frame-7"><text xml:space="preserve"><tspan x="15" y="30">              ,;,::</tspan>
+<tspan x="15" y="49">         .;|gM%%M%M@WMWj,</tspan>
+<tspan x="15" y="68">       :#MWW##MMM@%@@%%MM#MM#k.</tspan>
+<tspan x="15" y="87">     !MMMWW%%MgM%M@%@%%@@%@@%MM#;</tspan>
+<tspan x="15" y="106">   !%%MW%M%Wg%MWMMM%M@@%@@@W@%W@%|</tspan>
+<tspan x="15" y="125">  j@@@%%@%@W%M%@#@gk##k#g#W%@@%@M@;</tspan>
+<tspan x="15" y="144">  !%%@%%#j!:;,:;.,:,,;,:!i||#@@@%%g</tspan>
+<tspan x="15" y="163">   #MW||i;|,::,,:.,;.:;i;!ii|i#%%Mj</tspan>
+<tspan x="15" y="182">   jWki:ii:;,.:..:,.:.:;!:|k!jikW%.</tspan>
+<tspan x="15" y="201">   !M!!|!ki|jj|i.,:,;ijkkjijj|jk%j</tspan>
+<tspan x="15" y="220">   .Wi;!i;!i;!j!|i:|i||ki|j!j||kj,</tspan>
+<tspan x="15" y="239">  ,i;ji;!i|#g!!i;;,||i!|gikj!ii!ki|</tspan>
+<tspan x="15" y="258">  ,;,!!.;;,:;.,;,::!!!,;:i;i!;|j||,</tspan>
+<tspan x="15" y="277">   ,;i:;,,:,,:.:|,:|j|;,;:,:!j!kk:</tspan>
+<tspan x="15" y="296">    ,|i:;,,:.,:i!:,;ji::.:;i;|iik</tspan>
+<tspan x="15" y="315">     .ii:;.,;.:|j|k!i|,,:,;ij|j..</tspan>
+<tspan x="15" y="334">      .!|::,:;i!|j!|ii!,:!i!k|:</tspan>
+<tspan x="15" y="353">       .!i;;i:|j!|i;|i!||!|i|:</tspan>
+<tspan x="15" y="372">         ;j;!i;!i!ij||j!|i|kj</tspan>
+<tspan x="15" y="391">          |i!!|;!i!!j!iii#g#k</tspan>
+<tspan x="15" y="410">          ;|iikj!#ggWg#Wgkkj!|</tspan>
+<tspan x="15" y="429">           ;!!!jiikjj##ijk|kj;.</tspan>
+<tspan x="15" y="448">            ,;.:!i;||!|i:|ji: ,:</tspan>
+<tspan x="15" y="467">       ,      .,:;,:;,;!|;; ,. ,: ,</tspan>
+<tspan x="15" y="486">                 .:,.;.;: .. .,</tspan>
+<tspan x="15" y="505">                  ,:.,. ,</tspan></text></g></g></g>
+<g class="terminal-line" clip-path="url(#terminal-type-0)" style="--typing-clip:url(#terminal-type-0);animation-duration:0.648s;animation-delay:0.180s"><text textLength="518.4" lengthAdjust="spacingAndGlyphs" x="405" y="30" fill="#24292f" >habibie@ciphernet ------------------------------------</text></g><rect class="typing-cursor" x="405" y="16" width="8" height="16" fill="#1a7f37" style="--line-width:532px;animation-duration:0.648s;animation-delay:0.180s;animation-timing-function:steps(54,end)"/>
+<g class="terminal-line" clip-path="url(#terminal-type-1)" style="--typing-clip:url(#terminal-type-1);animation-duration:0.540s;animation-delay:0.898s"><text textLength="432" lengthAdjust="spacingAndGlyphs" x="405" y="68" fill="#24292f"><tspan fill="#8c959f">. </tspan><tspan fill="#953800">Focus</tspan>:<tspan fill="#8c959f"> ......... </tspan><tspan fill="#0a3069">Cybersecurity &amp; networking</tspan></text></g><rect class="typing-cursor" x="405" y="54" width="8" height="16" fill="#1a7f37" style="--line-width:445.6px;animation-duration:0.540s;animation-delay:0.898s;animation-timing-function:steps(45,end)"/>
+<g class="terminal-line" clip-path="url(#terminal-type-2)" style="--typing-clip:url(#terminal-type-2);animation-duration:0.468s;animation-delay:1.508s"><text textLength="374.4" lengthAdjust="spacingAndGlyphs" x="405" y="94" fill="#24292f"><tspan fill="#8c959f">. </tspan><tspan fill="#953800">Status</tspan>:<tspan fill="#8c959f"> ........ </tspan><tspan fill="#0a3069">Learning &amp; exploring</tspan></text></g><rect class="typing-cursor" x="405" y="80" width="8" height="16" fill="#1a7f37" style="--line-width:388px;animation-duration:0.468s;animation-delay:1.508s;animation-timing-function:steps(39,end)"/>
+<g class="terminal-line" clip-path="url(#terminal-type-3)" style="--typing-clip:url(#terminal-type-3);animation-duration:0.060s;animation-delay:2.046s"><text textLength="19.2" lengthAdjust="spacingAndGlyphs" x="405" y="132" fill="#8c959f" >. </text></g><rect class="typing-cursor" x="405" y="118" width="8" height="16" fill="#1a7f37" style="--line-width:32.8px;animation-duration:0.060s;animation-delay:2.046s;animation-timing-function:steps(2,end)"/>
+<g class="terminal-line" clip-path="url(#terminal-type-4)" style="--typing-clip:url(#terminal-type-4);animation-duration:0.648s;animation-delay:2.176s"><text textLength="518.4" lengthAdjust="spacingAndGlyphs" x="405" y="170" fill="#24292f" >- Interests ------------------------------------------</text></g><rect class="typing-cursor" x="405" y="156" width="8" height="16" fill="#1a7f37" style="--line-width:532px;animation-duration:0.648s;animation-delay:2.176s;animation-timing-function:steps(54,end)"/>
+<g class="terminal-line" clip-path="url(#terminal-type-5)" style="--typing-clip:url(#terminal-type-5);animation-duration:0.540s;animation-delay:2.894s"><text textLength="432" lengthAdjust="spacingAndGlyphs" x="405" y="208" fill="#24292f"><tspan fill="#8c959f">. </tspan><tspan fill="#953800">Network</tspan>:<tspan fill="#8c959f"> ....... </tspan><tspan fill="#0a3069">Security &amp; ethical hacking</tspan></text></g><rect class="typing-cursor" x="405" y="194" width="8" height="16" fill="#1a7f37" style="--line-width:445.6px;animation-duration:0.540s;animation-delay:2.894s;animation-timing-function:steps(45,end)"/>
+<g class="terminal-line" clip-path="url(#terminal-type-6)" style="--typing-clip:url(#terminal-type-6);animation-duration:0.492s;animation-delay:3.504s"><text textLength="393.59999999999997" lengthAdjust="spacingAndGlyphs" x="405" y="234" fill="#24292f"><tspan fill="#8c959f">. </tspan><tspan fill="#953800">Analysis</tspan>:<tspan fill="#8c959f"> ...... </tspan><tspan fill="#0a3069">Vulnerability analysis</tspan></text></g><rect class="typing-cursor" x="405" y="220" width="8" height="16" fill="#1a7f37" style="--line-width:407.2px;animation-duration:0.492s;animation-delay:3.504s;animation-timing-function:steps(41,end)"/>
+<g class="terminal-line" clip-path="url(#terminal-type-7)" style="--typing-clip:url(#terminal-type-7);animation-duration:0.408s;animation-delay:4.066s"><text textLength="326.4" lengthAdjust="spacingAndGlyphs" x="405" y="260" fill="#24292f"><tspan fill="#8c959f">. </tspan><tspan fill="#953800">Defense</tspan>:<tspan fill="#8c959f"> ....... </tspan><tspan fill="#0a3069">Network defense</tspan></text></g><rect class="typing-cursor" x="405" y="246" width="8" height="16" fill="#1a7f37" style="--line-width:340px;animation-duration:0.408s;animation-delay:4.066s;animation-timing-function:steps(34,end)"/>
+<g class="terminal-line" clip-path="url(#terminal-type-8)" style="--typing-clip:url(#terminal-type-8);animation-duration:0.540s;animation-delay:4.544s"><text textLength="432" lengthAdjust="spacingAndGlyphs" x="405" y="286" fill="#24292f"><tspan fill="#8c959f">. </tspan><tspan fill="#953800">Cloud</tspan>:<tspan fill="#8c959f"> ......... </tspan><tspan fill="#0a3069">Infrastructure &amp; DevSecOps</tspan></text></g><rect class="typing-cursor" x="405" y="272" width="8" height="16" fill="#1a7f37" style="--line-width:445.6px;animation-duration:0.540s;animation-delay:4.544s;animation-timing-function:steps(45,end)"/>
+<g class="terminal-line" clip-path="url(#terminal-type-9)" style="--typing-clip:url(#terminal-type-9);animation-duration:0.060s;animation-delay:5.154s"><text textLength="19.2" lengthAdjust="spacingAndGlyphs" x="405" y="324" fill="#8c959f" >. </text></g><rect class="typing-cursor" x="405" y="310" width="8" height="16" fill="#1a7f37" style="--line-width:32.8px;animation-duration:0.060s;animation-delay:5.154s;animation-timing-function:steps(2,end)"/>
+<g class="terminal-line" clip-path="url(#terminal-type-10)" style="--typing-clip:url(#terminal-type-10);animation-duration:0.648s;animation-delay:5.284s"><text textLength="518.4" lengthAdjust="spacingAndGlyphs" x="405" y="362" fill="#24292f" >- Contact --------------------------------------------</text></g><rect class="typing-cursor" x="405" y="348" width="8" height="16" fill="#1a7f37" style="--line-width:532px;animation-duration:0.648s;animation-delay:5.284s;animation-timing-function:steps(54,end)"/>
+<g class="terminal-line" clip-path="url(#terminal-type-11)" style="--typing-clip:url(#terminal-type-11);animation-duration:0.420s;animation-delay:6.002s"><text textLength="336" lengthAdjust="spacingAndGlyphs" x="405" y="400" fill="#24292f"><tspan fill="#8c959f">. </tspan><tspan fill="#953800">Instagram</tspan>:<tspan fill="#8c959f"> ..... </tspan><tspan fill="#0a3069">@mhabibierabbani</tspan></text></g><rect class="typing-cursor" x="405" y="386" width="8" height="16" fill="#1a7f37" style="--line-width:349.6px;animation-duration:0.420s;animation-delay:6.002s;animation-timing-function:steps(35,end)"/>
+<a href="mailto:mhabibierabbani@gmail.com"><g class="terminal-line" clip-path="url(#terminal-type-12)" style="--typing-clip:url(#terminal-type-12);animation-duration:0.528s;animation-delay:6.492s"><text textLength="422.4" lengthAdjust="spacingAndGlyphs" x="405" y="426" fill="#24292f"><tspan fill="#8c959f">. </tspan><tspan fill="#953800">Email</tspan>:<tspan fill="#8c959f"> ......... </tspan><tspan fill="#0a3069">mhabibierabbani@gmail.com</tspan></text></g><rect class="typing-cursor" x="405" y="412" width="8" height="16" fill="#1a7f37" style="--line-width:436px;animation-duration:0.528s;animation-delay:6.492s;animation-timing-function:steps(44,end)"/></a>
+<g class="terminal-line" clip-path="url(#terminal-type-13)" style="--typing-clip:url(#terminal-type-13);animation-duration:0.276s;animation-delay:7.090s"><text textLength="220.79999999999998" lengthAdjust="spacingAndGlyphs" x="405" y="478" fill="#1a7f37" >$ learn; share; connect</text></g><rect class="typing-cursor" x="405" y="464" width="8" height="16" fill="#1a7f37" style="--line-width:234.39999999999998px;animation-duration:0.276s;animation-delay:7.090s;animation-timing-function:steps(23,end)"/>
+<g class="terminal-line" clip-path="url(#terminal-type-14)" style="--typing-clip:url(#terminal-type-14);animation-duration:0.420s;animation-delay:7.436s"><text textLength="336" lengthAdjust="spacingAndGlyphs" x="405" y="506" fill="#8c959f" >// Curiosity. Security. Connection.</text></g><rect class="typing-cursor" x="405" y="492" width="8" height="16" fill="#1a7f37" style="--line-width:349.6px;animation-duration:0.420s;animation-delay:7.436s;animation-timing-function:steps(35,end)"/>
+</svg>
